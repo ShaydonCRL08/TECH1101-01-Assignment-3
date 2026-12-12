@@ -7,59 +7,59 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <h1>Cashier Calculator</h1>
+    <h1>Cashier Calculator</h1>
 
-  <div class="sections">
+    <div class="sections">
 
     <section>
-      <h2>Admin</h2>
+        <h2>Admin</h2>
 
-      <h3>Add a product</h3>
-      <input id="productName" placeholder="Product name">
-      <input id="productPrice" type="number" placeholder="Price">
-      <button onclick="addProduct()">Add Product</button>
+        h3>Add a product</h3>
+        <input id="productName" placeholder="Product name">
+        <input id="productPrice" type="number" placeholder="Price">
+        <button onclick="addProduct()">Add Product</button>
 
-      <h3>Change a price</h3>
-      <select id="changeList"></select>
-      <input id="newPrice" type="number" placeholder="New price">
-      <button onclick="changePrice()">Change Price</button>
+        <h3>Change a price</h3>
+        <select id="changeList"></select>
+        <input id="newPrice" type="number" placeholder="New price">
+        <button onclick="changePrice()">Change Price</button>
     </section>
 
     <section>
-      <h2>Checkout</h2>
-      <button onclick="newTransaction()">New Transaction</button>
+        <h2>Checkout</h2>
+        <button onclick="newTransaction()">New Transaction</button>
 
-      <h3>Choose a product</h3>
-      <select id="productList"></select>
+        <h3>Choose a product</h3>
+        <select id="productList"></select>
 
-      <p>Units: <span id="units">1</span></p>
+        <p>Units: <span id="units">1</span></p>
 
-      <div class="number-buttons">
-        <button onclick="setUnits(1)">1</button>
-        <button onclick="setUnits(2)">2</button>
-        <button onclick="setUnits(3)">3</button>
-        <button onclick="setUnits(4)">4</button>
-        <button onclick="setUnits(5)">5</button>
-        <button onclick="setUnits(6)">6</button>
-        <button onclick="setUnits(7)">7</button>
-        <button onclick="setUnits(8)">8</button>
-        <button onclick="setUnits(9)">9</button>
-      </div>
+        <div class="number-buttons">
+            <button onclick="setUnits(1)">1</button>
+            <button onclick="setUnits(2)">2</button>
+            <button onclick="setUnits(3)">3</button>
+            <button onclick="setUnits(4)">4</button>
+            <button onclick="setUnits(5)">5</button>
+            <button onclick="setUnits(6)">6</button>
+            <button onclick="setUnits(7)">7</button>
+            <button onclick="setUnits(8)">8</button>
+            <button onclick="setUnits(9)">9</button>
+        </div>
 
-      <button onclick="addToCart()">Add to Cart</button>
-      <button onclick="pay()">Pay</button>
+    <button onclick="addToCart()">Add to Cart</button>
+    <button onclick="pay()">Pay</button>
 
-      <h3>Cart</h3>
-      <div id="cart"></div>
+    <h3>Cart</h3>
+    <div id="cart"></div>
     </section>
 
     <section>
-      <h2>Receipt</h2>
-      <pre id="receipt">No receipt yet.</pre>
+        <h2>Receipt</h2>
+        <pre id="receipt">No receipt yet.</pre>
     </section>
 
-  </div>
+    </div>
 
-  <script src="./script.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
