@@ -29,3 +29,9 @@ button, input, select {
     display: grid;
     grid-template-columns: repeat(3, 40px);
 }
+
+@media (max-width: 700px) {
+    .section {
+        flex-direction: column;
+    }
+}

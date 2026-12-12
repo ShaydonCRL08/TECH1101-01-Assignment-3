@@ -16,16 +16,17 @@
             <h3>Add a product</h3>
             <input id="productName" placeholder="Product name">
             <input id="productPrice" type="number">
-            <button></button>
+            <button onclick="addProduct()">Add Product</button>
 
             <h3>Change a price</h3>
             <select id="changelist"></select>
             <input id="newPrice" type="number" placeholder="New price">
+            <button onclick="changePrice()">Change Price</button>
         </section>
 
         <section>
             <h2>Checkout</h2>
-            <button></button>
+            <button onclick="newTransaction()">New Transaction</button>
 
             <h3>choose a product</h3>
             <select id="productList"></select>
@@ -33,15 +34,15 @@
             <p>Units: <span id="units">1</span></p>
 
             <div class="number-buttons">
-                <button>1</button>
-                <button>2</button>
-                <button>3</button>
-                <button>4</button>
-                <button>5</button>
-                <button>6</button>
-                <button>7</button>
-                <button>8</button>
-                <button>8</button>
+                <button onclick="setUnits(1)">1</button>
+                <button onclick="setUnits(2)">2</button>
+                <button onclick="setUnits(3)">3</button>
+                <button onclick="setUnits(4)">4</button>
+                <button onclick="setUnits(5)">5</button>
+                <button onclick="setUnits(6)">6</button>
+                <button onclick="setUnits(7)">7</button>
+                <button onclick="setUnits(8)">8</button>
+                <button onclick="setUnits(9)">8</button>
             </div>
 
             <button>Add to Cart</button>
@@ -56,6 +57,6 @@
             <pre id="receipt">No receipt yet.</pre>
         </setcion>
     </div>
-    <script src="script.js"></script>
+    <script src="./script.js"></script>
 </body>
 </html>
